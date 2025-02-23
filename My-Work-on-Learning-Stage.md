@@ -1,5 +1,7 @@
 Step 1 : GitHub Installation and Version Checking
 
+`git --version`
+
 ![image](https://github.com/user-attachments/assets/db1072f4-c945-4323-9c16-91aaa680e886)
 
 
