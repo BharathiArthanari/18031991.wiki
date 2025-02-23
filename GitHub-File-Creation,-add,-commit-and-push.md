@@ -35,3 +35,15 @@ Step 7 : Commit the file in github
 `git commit -m "Added 18031991.txt"`
 
 ![image](https://github.com/user-attachments/assets/ab6319e9-dbfd-45e8-afdf-1029837e2d1a)
+
+
+Step 8: Push the locally stored file into globally online
+`git remote add origin https://github.com/BharathiArthanari/18031991`
+
+![image](https://github.com/user-attachments/assets/a82eb5dc-56b0-4ce4-ab44-ff13b5d0d0ca)
+
+Hint: To see the log to check who are all made changes
+
+`git log`
+
+![image](https://github.com/user-attachments/assets/2c140d97-ba3b-4a51-9ad4-f28619e90336)
