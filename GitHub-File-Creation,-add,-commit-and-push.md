@@ -16,6 +16,19 @@ Step 4 : Create the new text file in the same folder
 ![image](https://github.com/user-attachments/assets/9675b880-171b-4d95-9629-5f4a46d03071)
 
 
+Step 5 : Add the file in git hub
+
+`git add 18031991.txt`
+![image](https://github.com/user-attachments/assets/a2b47d18-e753-4144-9d8f-12939102bd0a)
+
+Step 6 : Configure the user name and email, if we are using github for the first time or any error occurs
+
+![image](https://github.com/user-attachments/assets/cf39a673-e22f-4d0c-8600-5cd7cc1ba7a3)
+
+
+
+
+
 Step 5 : Add any content in the file
 
 ![image](https://github.com/user-attachments/assets/151fd787-775f-49df-9c1a-c9b2eb878566)
