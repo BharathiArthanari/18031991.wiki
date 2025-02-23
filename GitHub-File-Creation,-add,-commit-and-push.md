@@ -47,3 +47,20 @@ Hint: To see the log to check who are all made changes
 `git log`
 
 ![image](https://github.com/user-attachments/assets/2c140d97-ba3b-4a51-9ad4-f28619e90336)
+
+
+Step 9: To push them first branch name should be changed
+
+`git branch`
+
+![image](https://github.com/user-attachments/assets/a179fd5f-734a-4871-9dfa-b0c4308a7bd4)
+
+
+Step 9: rename the branch
+
+`git branch -M main`
+`git branch`
+
+![image](https://github.com/user-attachments/assets/4b005293-72a0-42dc-80fa-e46fa8a35ae1)
+
+
